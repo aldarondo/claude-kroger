@@ -2,7 +2,7 @@ services:
   claude-kroger:
     image: ghcr.io/aldarondo/claude-kroger:latest
     container_name: claude-kroger
-    restart: unless-stopped
+    restart: always
     environment:
       - KROGER_CLIENT_ID=${KROGER_CLIENT_ID}
       - KROGER_CLIENT_SECRET=${KROGER_CLIENT_SECRET}
